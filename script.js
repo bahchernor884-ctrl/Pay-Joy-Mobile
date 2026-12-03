@@ -122,7 +122,7 @@ if (nameValue.trim() === ""  || phoneValue.trim() === "") {
     role: "Phone Repair Technician",
     bio: "Phone repair Technician specializing in screen, battery, and charging port replacement.",
     photo: "images/gas.jpg",
-    phone: "23275050924",
+    phone: "23280190304",
     first: "Gassimu"
   },
   {
@@ -130,7 +130,7 @@ if (nameValue.trim() === ""  || phoneValue.trim() === "") {
     role: "Phone Repair Technician",
     bio: "Phone repair Technician specializing in screen, battery, and charging port replacement.",
     photo: "images/mustapha.png",
-    phone: "23272497013",
+    phone: "23271431372",
     first: "Mustapha"
   }
 ];
